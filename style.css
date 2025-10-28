@@ -1,0 +1,31 @@
+.t{
+    border: solid;
+    border-top: 10px;
+    background-color: aqua;
+    color: blue;
+    width: 1500px;
+    height: 100px;
+}
+.o{
+    width: 220px;
+    border-radius: 10px;
+    
+}
+.p{
+    width: 250px;
+    border-radius: 10px;
+}
+.u{width: 250px;
+border-radius: 10px;
+}
+.n{
+    border: solid;
+    border-bottom: 10px;
+    background-color: aqua;
+    color: blue;
+    width: 1500px;
+    height: 75px;
+}
+.y{
+    border-radius: 10px;
+}
